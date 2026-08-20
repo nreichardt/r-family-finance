@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R. Family Finance</title>
+<meta name="description" content="A private, self-hosted personal finance application operated by one individual for one household.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fbfaf8; --fg: #1c1b19; --muted: #5d5a54; --rule: #e3e0da; --link: #1c5d3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16150f; --fg: #eceae4; --muted: #a9a49a; --rule: #33302a; --link: #7fc79c; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 3rem 1.25rem 5rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 ui-serif, Georgia, "Times New Roman", serif;
+  }
+  main { max-width: 34rem; margin: 0 auto; }
+  img.logo { width: 76px; height: 76px; display: block; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.01em; }
+  p.tagline { margin: 0 0 2.25rem; color: var(--muted); }
+  h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .09em;
+       color: var(--muted); margin: 2.25rem 0 .6rem;
+       font-family: ui-sans-serif, system-ui, sans-serif; }
+  ul { padding-left: 1.1rem; margin: 0; }
+  li { margin-bottom: .35rem; }
+  a { color: var(--link); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+           color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="">
+  <h1>R. Family Finance</h1>
+  <p class="tagline">A private, self-hosted personal finance application, operated by
+  one individual for one household.</p>
+
+  <h2>What it is</h2>
+  <p>It gathers balances, transactions, investment holdings, and liability terms
+  from accounts the household already holds, and presents them as one net-worth,
+  budgeting, and cash-flow view. It runs on hardware in the operator's home.</p>
+
+  <h2>Who uses it</h2>
+  <p>Two people: the operator and their spouse. It is not a commercial product.
+  It has no customers, is not distributed, sold, or licensed, and is not offered
+  to the public.</p>
+
+  <h2>What it never does</h2>
+  <ul>
+    <li>It never asks for, sees, or stores an institution password — authorization
+      happens inside the provider's own hosted login flow.</li>
+    <li>It never moves money. There is no code path that initiates a payment,
+      transfer, trade, or account change.</li>
+    <li>It never sells, shares, or transfers data to a third party.</li>
+    <li>It never uses household data to train a machine-learning model.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p><a href="privacy.html">Privacy policy</a> — what is collected, how it is used,
+  where it lives, and how long it is kept.</p>
+
+  <footer>
+    Contact: <a href="mailto:took_cause_0n@icloud.com">took_cause_0n@icloud.com</a>
+  </footer>
+</main>
+</body>
+</html>
